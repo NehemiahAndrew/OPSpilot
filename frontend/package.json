@@ -4,9 +4,9 @@
   "private": true,
   "description": "OpsPilot frontend - Next.js 14 (App Router), React 18, TypeScript strict, Tailwind, shadcn/ui, Lucide.",
   "scripts": {
-    "dev": "next dev",
-    "build": "next build",
-    "start": "next start",
+    "dev": "node init && next dev",
+    "build": "node init && next build",
+    "start": "node init && next start",
     "lint": "next lint",
     "type-check": "tsc --noEmit"
   },
